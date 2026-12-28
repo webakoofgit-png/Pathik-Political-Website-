@@ -223,6 +223,7 @@ button {
   background: #fff;
 }
 .hero-image,
+.hero-image-mobile,
 .hero-scrim {
   position: absolute;
   inset: 0;
@@ -231,6 +232,13 @@ button {
   background: url("https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=2200&q=88")
     center 45% / cover;
   image-rendering: auto;
+  filter: contrast(1.06) saturate(1.04);
+}
+.hero-image-mobile {
+  display: none;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
   filter: contrast(1.06) saturate(1.04);
 }
 .hero-scrim {
@@ -1513,13 +1521,19 @@ h2 em {
     height: 44px !important;
   }
   .nav-dropdown-menu {
-    display: block;
+    display: none;
     position: static;
     width: auto;
     padding: 0 0 8px 14px;
     background: transparent;
     border: 0;
     box-shadow: none;
+  }
+  .nav-dropdown.is-open .nav-dropdown-menu {
+    display: block;
+  }
+  .nav-dropdown:not(.is-open) .nav-dropdown-menu {
+    display: none;
   }
   .nav-dropdown-menu a {
     height: 36px !important;
@@ -1546,6 +1560,8 @@ h2 em {
   }
   .menu-toggle {
     display: block;
+    color: #fff;
+    margin-left: auto;
   }
   .logo-link {
     width: 125px;
@@ -1757,9 +1773,16 @@ h2 em {
     min-height: 640px;
     background-position: center center;
   }
+  .hero-image {
+    display: none;
+  }
+  .hero-image-mobile {
+    display: block;
+  }
   .hero-content {
     width: calc(100% - 36px);
     padding-top: 0;
+    transform: translateY(-32px);
   }
   .hero h1 {
     font-size: clamp(44px, 13vw, 64px);
@@ -1767,6 +1790,16 @@ h2 em {
   }
   .hero-subtitle {
     line-height: 1.55;
+  }
+  .hero-actions {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: nowrap;
+  }
+  .hero-actions .button {
+    padding: 14px 15px;
+    white-space: nowrap;
   }
   .intro.section-pad,
   .strategy.section-pad {

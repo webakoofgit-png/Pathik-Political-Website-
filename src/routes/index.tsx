@@ -16,6 +16,7 @@ import {
 import { useState } from "react";
 import bannerImage from "../assets/banner main.webp";
 import ctaImage from "../assets/cta.jpg";
+import mobileBannerImage from "../assets/mobile banner 1.webp";
 import pathikLogo from "../assets/pathik.png";
 import whyPathikImage from "../assets/why pathik.png";
 import bjpLogo from "../assets/political party logo/BJP.png";
@@ -126,6 +127,7 @@ const partyLogos = [
 
 function Index() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [servicesOpen, setServicesOpen] = useState(false);
   return (
     <main className="site-shell">
       <header className="site-header">
@@ -142,8 +144,17 @@ function Index() {
           </a>
           {navItems.map((item) =>
             item === "Services" ? (
-              <div className="nav-dropdown" key={item}>
-                <a href="/services" className="nav-dropdown-trigger">
+              <div className={servicesOpen ? "nav-dropdown is-open" : "nav-dropdown"} key={item}>
+                <a
+                  href="/services"
+                  className="nav-dropdown-trigger"
+                  onClick={(event) => {
+                    if (window.innerWidth <= 680) {
+                      event.preventDefault();
+                      setServicesOpen((open) => !open);
+                    }
+                  }}
+                >
                   Services <ChevronDown size={13} />
                 </a>
                 <div className="nav-dropdown-menu">
@@ -184,6 +195,10 @@ function Index() {
       </header>
       <section className="hero" id="top">
         <div className="hero-image" style={{ backgroundImage: `url(${bannerImage})` }} />
+        <div
+          className="hero-image-mobile"
+          style={{ backgroundImage: `url(${mobileBannerImage})` }}
+        />
         <div className="hero-scrim" />
         <div className="hero-content container">
           <p className="eyebrow light">
