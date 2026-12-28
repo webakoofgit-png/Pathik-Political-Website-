@@ -176,12 +176,35 @@ button {
   color: #fff;
   padding: 0 5px;
   position: absolute;
-  right: max(24px, calc((100vw - 1180px) / 2));
+  right: 24px;
   top: 50%;
   transform: translateY(-50%);
   transition: color 0.2s;
 }
 .instagram-link:hover {
+  color: var(--yellow) !important;
+}
+.linkedin-link,
+.facebook-link {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  height: 44px !important;
+  color: #fff;
+  padding: 0 5px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: color 0.2s;
+}
+.linkedin-link {
+  right: 66px;
+}
+.facebook-link {
+  right: 108px;
+}
+.linkedin-link:hover,
+.facebook-link:hover {
   color: var(--yellow) !important;
 }
 .menu-toggle {
@@ -1701,6 +1724,103 @@ h2 em {
   .footer-bottom {
     gap: 12px;
     flex-direction: column;
+  }
+}
+
+@media (max-width: 1100px) {
+  .footer-modern {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: 38px;
+  }
+  .footer-brand {
+    grid-column: span 3;
+  }
+  .strategy-grid {
+    gap: 42px;
+  }
+  .strategy-copy h2 {
+    font-size: clamp(38px, 5vw, 58px);
+  }
+}
+
+@media (max-width: 680px) {
+  .site-header {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+  .header-social-link {
+    position: static;
+    transform: none;
+    height: 40px !important;
+  }
+  .hero {
+    min-height: 640px;
+    background-position: center center;
+  }
+  .hero-content {
+    width: calc(100% - 36px);
+    padding-top: 0;
+  }
+  .hero h1 {
+    font-size: clamp(44px, 13vw, 64px);
+    max-width: 100%;
+  }
+  .hero-subtitle {
+    line-height: 1.55;
+  }
+  .intro.section-pad,
+  .strategy.section-pad {
+    padding: 48px 0;
+  }
+  .intro-copy-featured h2,
+  .strategy h2 {
+    font-size: clamp(38px, 11vw, 54px);
+  }
+  .intro-copy-body,
+  .strategy-copy > p:not(.eyebrow) {
+    font-size: 15px;
+    text-align: left;
+  }
+  .services-showcase.section-pad {
+    padding: 54px 0;
+  }
+  .services-showcase-heading h2 {
+    font-size: clamp(38px, 12vw, 54px);
+  }
+  .service-showcase-item h3 {
+    font-size: 21px;
+  }
+  .contact-banner {
+    min-height: 440px;
+    background-size: cover;
+    background-position: center;
+  }
+  .contact-content {
+    width: calc(100% - 30px);
+    transform: none;
+  }
+  .contact-content h2 {
+    font-size: clamp(42px, 12vw, 62px);
+    line-height: 0.98;
+  }
+  .contact-content > p:not(.eyebrow) {
+    font-size: 14px;
+    max-width: 340px;
+  }
+  .footer-modern {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding-bottom: 34px;
+  }
+  .footer-brand {
+    grid-column: auto;
+  }
+  .footer-column h3 {
+    margin-bottom: 5px;
+  }
+  .footer-bottom {
+    align-items: flex-start;
   }
 }
 

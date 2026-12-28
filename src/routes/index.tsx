@@ -8,6 +8,7 @@ import {
   Facebook,
   Globe2,
   Instagram,
+  Linkedin,
   Menu,
   MessageSquareText,
   X,
@@ -163,8 +164,14 @@ function Index() {
           <a href="/contact" className="nav-contact">
             Contact <ArrowUpRight size={14} />
           </a>
-          <a href="#contact" className="instagram-link" aria-label="Instagram">
+          <a href="#contact" className="header-social-link instagram-link" aria-label="Instagram">
             <Instagram size={21} strokeWidth={1.8} />
+          </a>
+          <a href="#contact" className="header-social-link linkedin-link" aria-label="LinkedIn">
+            <Linkedin size={21} strokeWidth={1.8} />
+          </a>
+          <a href="#contact" className="header-social-link facebook-link" aria-label="Facebook">
+            <Facebook size={21} strokeWidth={1.8} />
           </a>
         </nav>
         <button
