@@ -1,10 +1,13 @@
 import {
   ArrowUpRight,
   BarChart3,
+  BriefcaseBusiness,
   Check,
   ChevronDown,
+  Facebook,
   Globe2,
   Instagram,
+  Linkedin,
   Menu,
   MessageSquareText,
   X,
@@ -74,10 +77,18 @@ export function PathikHeader() {
         <a href="/contact" className="nav-contact">
           Contact <ArrowUpRight size={14} />
         </a>
-        <a href="/contact" className="instagram-link" aria-label="Instagram">
+      </nav>
+      <div className="header-social-links" aria-label="Social links">
+        <a href="/contact" className="header-social-link instagram-link" aria-label="Instagram">
           <Instagram size={21} strokeWidth={1.8} />
         </a>
-      </nav>
+        <a href="/contact" className="header-social-link linkedin-link" aria-label="LinkedIn">
+          <Linkedin size={21} strokeWidth={1.8} />
+        </a>
+        <a href="/contact" className="header-social-link facebook-link" aria-label="Facebook">
+          <Facebook size={21} strokeWidth={1.8} />
+        </a>
+      </div>
       <button
         className="menu-toggle"
         aria-label={menuOpen ? "Close menu" : "Open menu"}

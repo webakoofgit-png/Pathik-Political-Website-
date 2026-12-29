@@ -175,6 +175,8 @@ function Index() {
           <a href="/contact" className="nav-contact">
             Contact <ArrowUpRight size={14} />
           </a>
+        </nav>
+        <div className="header-social-links" aria-label="Social links">
           <a href="#contact" className="header-social-link instagram-link" aria-label="Instagram">
             <Instagram size={21} strokeWidth={1.8} />
           </a>
@@ -184,7 +186,7 @@ function Index() {
           <a href="#contact" className="header-social-link facebook-link" aria-label="Facebook">
             <Facebook size={21} strokeWidth={1.8} />
           </a>
-        </nav>
+        </div>
         <button
           className="menu-toggle"
           aria-label={menuOpen ? "Close menu" : "Open menu"}

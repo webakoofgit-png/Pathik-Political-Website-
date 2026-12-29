@@ -44,9 +44,9 @@ button {
   align-items: center;
   justify-content: space-between;
   padding-top: 0;
-  padding-right: max(32px, calc((100vw - 1180px) / 2));
+  padding-right: 24px;
   padding-bottom: 0;
-  padding-left: max(24px, calc((100vw - 1240px) / 2));
+  padding-left: 24px;
   background: var(--navy);
   position: relative;
   z-index: 10;
@@ -168,6 +168,13 @@ button {
 .nav-dropdown:focus-within .nav-dropdown-menu {
   display: block;
 }
+.header-social-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 0 0 auto;
+  margin-left: auto;
+}
 .instagram-link {
   display: inline-flex !important;
   align-items: center;
@@ -175,10 +182,8 @@ button {
   height: 44px !important;
   color: #fff;
   padding: 0 5px;
-  position: absolute;
-  right: 24px;
-  top: 50%;
-  transform: translateY(-50%);
+  position: static;
+  transform: none;
   transition: color 0.2s;
 }
 .instagram-link:hover {
@@ -192,9 +197,8 @@ button {
   height: 44px !important;
   color: #fff;
   padding: 0 5px;
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
+  position: static;
+  transform: none;
   transition: color 0.2s;
 }
 .linkedin-link {
@@ -206,6 +210,24 @@ button {
 .linkedin-link:hover,
 .facebook-link:hover {
   color: var(--yellow) !important;
+}
+@media (min-width: 681px) {
+  .site-header .nav-contact {
+    /* Keep Contact in the navigation flow so it cannot overlap the previous item. */
+    transform: none;
+  }
+}
+
+@media (min-width: 681px) and (max-width: 1180px) {
+  .main-nav {
+    gap: 16px;
+    font-size: 13px;
+  }
+
+  .main-nav .nav-contact {
+    margin-left: 0;
+    padding-inline: 10px;
+  }
 }
 .menu-toggle {
   display: none;
@@ -1450,6 +1472,13 @@ h2 em {
   align-self: flex-start;
   margin-top: 12px;
 }
+.main-nav {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
 @media (max-width: 900px) {
   .main-nav {
     gap: 14px;
@@ -1561,7 +1590,7 @@ h2 em {
   .menu-toggle {
     display: block;
     color: #fff;
-    margin-left: auto;
+    margin-left: 0;
   }
   .logo-link {
     width: 125px;
@@ -1570,6 +1599,7 @@ h2 em {
   .main-nav {
     display: none;
     position: absolute;
+    transform: none;
     top: 80px;
     left: 0;
     right: 0;
@@ -1763,6 +1793,13 @@ h2 em {
   .site-header {
     padding-left: 14px;
     padding-right: 14px;
+  }
+  .header-social-links {
+    justify-content: flex-end;
+    gap: 6px;
+    margin-left: auto;
+    margin-right: 8px;
+    padding-top: 0;
   }
   .header-social-link {
     position: static;
