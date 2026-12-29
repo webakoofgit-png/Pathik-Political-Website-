@@ -994,6 +994,7 @@ h2 em {
 }
 .mission {
   background: #0c2340;
+  margin-top: 24px;
 }
 .mission.section-pad {
   padding: 32px 0;
@@ -1642,6 +1643,7 @@ h2 em {
 }
 .founder-section {
   background: #fff;
+  margin-top: 24px;
 }
 .founder-section .container {
   width: min(1500px, calc(100% - 64px));
