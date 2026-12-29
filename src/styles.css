@@ -370,8 +370,10 @@ h2 em {
   padding: 0;
   overflow: hidden;
 }
-.clients-section {
+.clients-section,
+.clients-section.section-pad {
   background: #eaf2ff;
+  padding: 42px 0;
 }
 .clients-before {
   display: none;
@@ -383,7 +385,7 @@ h2 em {
   display: none;
 }
 .clients-heading h2 {
-  margin-top: 18px;
+  margin-top: 10px;
   font-size: clamp(38px, 4vw, 58px);
 }
 .clients-heading h2 em {
@@ -394,11 +396,11 @@ h2 em {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
-  margin-top: 42px;
+  margin-top: 20px;
 }
 .client-card {
-  min-height: 190px;
-  padding: 24px;
+  min-height: 135px;
+  padding: 18px;
   background: #fff;
   border: 1px solid #dce4ee;
   position: relative;
