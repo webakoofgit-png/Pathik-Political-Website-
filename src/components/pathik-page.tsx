@@ -15,6 +15,10 @@ import {
 import { useState } from "react";
 import bannerImage from "../assets/banner main.webp";
 import pathikLogo from "../assets/pathik.png";
+import aboutPageImage from "../assets/about page.webp";
+import founderImage from "../assets/why pathik.png";
+import breadcrumbImage from "../assets/1200 by 600.webp";
+import mobileBreadcrumbImage from "../assets/breadcrumbb.webp";
 
 const navItems = [
   ["About Us", "/about-us"],
@@ -103,7 +107,7 @@ export function PathikHeader() {
 export function PathikFooter() {
   return (
     <footer className="site-footer">
-      <div className="container footer-top">
+      <div className="container footer-top footer-legacy">
         <a className="logo-link footer-logo-link" href="/">
           <img
             className="pathik-logo"
@@ -124,9 +128,52 @@ export function PathikFooter() {
           <a href="/contact">LinkedIn ↗</a>
         </div>
       </div>
+      <div className="container footer-top footer-modern">
+        <div className="footer-brand">
+          <a className="logo-link footer-logo-link" href="/">
+            <img className="pathik-logo" src={pathikLogo} alt="PATHIK" />
+          </a>
+          <p>Strategic guidance. Powerful communication. Meaningful impact.</p>
+          <div className="footer-socials">
+            <a href="/contact" aria-label="Instagram"><Instagram size={20} /></a>
+            <a href="/contact" aria-label="Facebook"><Facebook size={18} /></a>
+            <a href="mailto:hello@pathik.in" aria-label="Email">@</a>
+          </div>
+        </div>
+        <div className="footer-column">
+          <h3>Services</h3>
+          <a href="/services">Political Leader Branding</a>
+          <a href="/services">DM Strategy & Planning</a>
+          <a href="/services">Social Media Management</a>
+          <a href="/services">Website Development</a>
+          <a href="/services">Election Campaign Strategy</a>
+        </div>
+        <div className="footer-column">
+          <h3>Explore</h3>
+          <a href="/">Home</a>
+          <a href="/about-us">About Us</a>
+          <a href="/services">Services</a>
+          <a href="/case-studies">Case Studies</a>
+          <a href="/insights">Insights</a>
+        </div>
+        <div className="footer-column">
+          <h3>Resources</h3>
+          <a href="/our-work">Our Work</a>
+          <a href="/campaigns">Campaigns</a>
+          <a href="/insights">Insights</a>
+          <a href="/contact">Get in touch</a>
+        </div>
+        <div className="footer-column footer-contact">
+          <h3>Get in touch</h3>
+          <p><strong>Email:</strong> <a href="mailto:hello@pathik.in">hello@pathik.in</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+919876543210">+91 98765 43210</a></p>
+          <p><strong>Address:</strong> Pune, Maharashtra, India</p>
+        </div>
+      </div>
       <div className="container footer-bottom">
         <span>© 2026 PATHIK. All rights reserved.</span>
         <span>Political consulting & strategic communication</span>
+        <a href="#top">Back to top â†‘</a>
       </div>
     </footer>
   );
@@ -137,12 +184,14 @@ export function InnerPage({
   title,
   accent,
   intro,
+  hideHeroImage = false,
   children,
 }: {
   eyebrow: string;
   title: string;
   accent: string;
   intro: string;
+  hideHeroImage?: boolean;
   children: React.ReactNode;
 }) {
   return (
@@ -150,9 +199,7 @@ export function InnerPage({
       <PathikHeader />
       <section
         className="inner-hero"
-        style={{
-          backgroundImage: `url(${bannerImage})`,
-        }}
+        style={hideHeroImage ? undefined : { backgroundImage: `url(${bannerImage})` }}
       >
         <div className="container">
           <p className="eyebrow light">
@@ -226,72 +273,105 @@ export function ServicesPage() {
 
 export function AboutPage() {
   return (
-    <InnerPage
-      eyebrow="About PATHIK"
-      title="Big-picture thinking."
-      accent="Ground-level expertise."
-      intro="We help political leaders and organisations turn complexity into a clear, credible path forward."
-    >
-      <section className="section-pad">
-        <div className="container about-copy-grid">
-          <div>
-            <p className="eyebrow">
-              <span /> Our point of view
-            </p>
-            <h2>
-              Better questions make
-              <br />
-              <em>better politics.</em>
-            </h2>
-          </div>
-          <div className="intro-copy">
-            <p>
-              PATHIK is a political consulting and strategic communication agency for leaders who
-              want to make a meaningful difference.
-            </p>
-            <p>
-              We bring together the rigour of research, the clarity of strategy and the power of
-              communication to help ideas find their people.
-            </p>
+    <main className="site-shell">
+      <PathikHeader />
+      <section
+        className="about-breadcrumb"
+        style={{
+          backgroundImage: `url(${breadcrumbImage})`,
+          ["--mobile-breadcrumb-image" as string]: `url(${mobileBreadcrumbImage})`,
+        }}
+      >
+        <div className="container">
+          <h1 className="about-breadcrumb-title">
+            ABOUT <em>PATHIK</em>
+          </h1>
+        </div>
+      </section>
+      <section className="about-page-section">
+        <div className="container">
+          <div className="about-feature-grid">
+            <div className="about-feature-copy">
+              <h2>
+                <span className="heading-dark">What</span>{" "}
+                <span className="heading-blue">Drives Us</span>
+              </h2>
+              <p>
+                We believe every strong public presence begins with understanding. At PATHIK, we
+                combine thoughtful research, clear strategy and creative communication to help
+                leaders and organisations communicate with confidence and purpose.
+              </p>
+              <p className="drives-subtitle">Our approach is built on three principles:</p>
+              <div className="principles-grid">
+                <article className="principle-card">
+                  <span>01</span>
+                  <h3>Understand</h3>
+                  <p>Listen, research and understand the ground reality.</p>
+                </article>
+                <article className="principle-card">
+                  <span>02</span>
+                  <h3>Strategise</h3>
+                  <p>Develop clear, focused communication strategies.</p>
+                </article>
+                <article className="principle-card">
+                  <span>03</span>
+                  <h3>Communicate</h3>
+                  <p>Bring ideas to life through creative and meaningful execution.</p>
+                </article>
+              </div>
+            </div>
+            <div className="about-feature-image">
+              <img src={aboutPageImage} alt="PATHIK political communication team" />
+            </div>
           </div>
         </div>
       </section>
       <section className="mission section-pad">
-        <div className="container mission-grid">
-          <div>
-            <p className="eyebrow">
-              <span /> What guides us
-            </p>
-            <h2>
-              Purpose with
-              <br />
-              <em>perspective.</em>
-            </h2>
-            <div className="mission-columns">
+        <div className="container mission-cards-wrap">
+          <div className="mission-cards">
+            <article className="mission-card mission-card-primary">
               <div>
-                <h3>Our mission</h3>
-                <p>
-                  To make political communication more thoughtful, more relevant and more human.
+                <h3>Our Mission</h3>
+                <p className="mission-card-description">
+                  To make political communication more thoughtful, relevant and human through clear
+                  strategy and meaningful storytelling.
                 </p>
               </div>
+            </article>
+            <article className="mission-card mission-card-secondary">
               <div>
-                <h3>Our vision</h3>
-                <p>A public life where better strategy makes meaningful progress possible.</p>
+                <h3>Our Vision</h3>
+                <p className="mission-card-description">
+                  To be a trusted partner for leaders and organisations, creating clearer public
+                  conversations and meaningful progress.
+                </p>
               </div>
-            </div>
-          </div>
-          <div className="mission-panel">
-            <span className="panel-kicker">PATHIK / 2026</span>
-            <h3>
-              Not just a campaign.
-              <br />
-              <em>A lasting point of view.</em>
-            </h3>
-            <span className="panel-mark">P</span>
+            </article>
           </div>
         </div>
       </section>
-    </InnerPage>
+      <section className="founder-section section-pad">
+        <div className="container founder-grid">
+          <div className="founder-image">
+            <img src={founderImage} alt="Vikram Gaikwad, founder of PATHIK" />
+          </div>
+          <div className="founder-copy">
+            <p className="eyebrow">The person behind PATHIK</p>
+            <h2>Vikram <em>Gaikwad.</em></h2>
+            <p>
+              Vikram Gaikwad is the founder of PATHIK, a political strategy and communication
+              agency built to help leaders and organisations find clarity, confidence and purpose
+              in public life.
+            </p>
+            <p>
+              With a grounded understanding of people, politics and communication, he brings
+              strategy and meaningful execution together to create lasting public impact.
+            </p>
+          </div>
+        </div>
+      </section>
+      <PathikFooter />
+    </main>
   );
 }
 
