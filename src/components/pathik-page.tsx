@@ -17,8 +17,13 @@ import bannerImage from "../assets/banner main.webp";
 import pathikLogo from "../assets/pathik.png";
 import aboutPageImage from "../assets/about page.webp";
 import founderImage from "../assets/why pathik.png";
+import serviceBreadcrumbImage from "../assets/service breadcrumb.webp";
 import breadcrumbImage from "../assets/1200 by 600.webp";
 import mobileBreadcrumbImage from "../assets/breadcrumbb.webp";
+import dmStrategyImage from "../assets/service/DM Strategy & Planning.webp";
+import onlineAdvertisementImage from "../assets/service/Online Advertisement.webp";
+import socialMediaImage from "../assets/service/Social Media Management.webp";
+import websiteDevelopmentImage from "../assets/service/Website Development.webp";
 
 const navItems = [
   ["About Us", "/about-us"],
@@ -33,14 +38,16 @@ const serviceList = [
   [
     BarChart3,
     "DM Strategy & Planning",
-    "Plan digital communication with clear goals and direction.",
+    "Build a clear digital roadmap by defining the right audience, message, channels and measurable goals for every stage of your public journey.",
+    dmStrategyImage,
   ],
-  [Globe2, "Social Media Management", "Keep your public conversation active and relevant."],
-  [BriefcaseBusiness, "Website Development", "Create a strong and credible digital home."],
+  [Globe2, "Social Media Management", "Keep your public conversation active with relevant content, consistent storytelling, community engagement and timely responses across platforms.", socialMediaImage],
+  [BriefcaseBusiness, "Website Development", "Create a strong, credible digital home that presents your work, vision and public presence clearly while making information easy to find.", websiteDevelopmentImage],
   [
     MessageSquareText,
     "Online Advertisement",
-    "Reach the right audiences with focused digital campaigns.",
+    "Reach the right audiences with focused digital campaigns designed to build awareness, strengthen your message and encourage meaningful action.",
+    onlineAdvertisementImage,
   ],
 ] as const;
 
@@ -185,6 +192,9 @@ export function InnerPage({
   accent,
   intro,
   hideHeroImage = false,
+  breadcrumbImage,
+  hideHeroText = false,
+  breadcrumbTitle,
   children,
 }: {
   eyebrow: string;
@@ -192,26 +202,37 @@ export function InnerPage({
   accent: string;
   intro: string;
   hideHeroImage?: boolean;
+  breadcrumbImage?: string;
+  hideHeroText?: boolean;
+  breadcrumbTitle?: string;
   children: React.ReactNode;
 }) {
   return (
     <main className="site-shell">
       <PathikHeader />
       <section
-        className="inner-hero"
-        style={hideHeroImage ? undefined : { backgroundImage: `url(${bannerImage})` }}
+        className={hideHeroText ? "inner-hero image-only" : "inner-hero"}
+        style={
+          hideHeroImage
+            ? undefined
+            : { backgroundImage: `url(${breadcrumbImage ?? bannerImage})` }
+        }
       >
-        <div className="container">
-          <p className="eyebrow light">
-            <span /> {eyebrow}
-          </p>
-          <h1>
-            {title}
-            <br />
-            <em>{accent}</em>
-          </h1>
-          <p>{intro}</p>
-        </div>
+        {breadcrumbTitle ? (
+          <h1 className="inner-breadcrumb-title">{breadcrumbTitle}</h1>
+        ) : !hideHeroText && (
+          <div className="container">
+            <p className="eyebrow light">
+              <span /> {eyebrow}
+            </p>
+            <h1>
+              {title}
+              <br />
+              <em>{accent}</em>
+            </h1>
+            <p>{intro}</p>
+          </div>
+        )}
       </section>
       {children}
       <PathikFooter />
@@ -226,15 +247,16 @@ export function ServicesPage() {
       title="Services built for"
       accent="public impact."
       intro="From the first question to the final result, PATHIK brings strategy, communication and execution into one clear frame."
+      breadcrumbImage={serviceBreadcrumbImage}
+      hideHeroText
     >
       <section className="section-pad services">
         <div className="container">
           <div className="services-grid">
-            {serviceList.map(([Icon, title, body], i) => (
+            {serviceList.map(([, title, body, image]) => (
               <article className="service-card" key={title}>
-                <div className="service-top">
-                  <span className="service-index">0{i + 1}</span>
-                  <Icon size={25} strokeWidth={1.45} />
+                <div className="service-card-image">
+                  <img src={image} alt={`${title} service`} />
                 </div>
                 <h3>{title}</h3>
                 <p>{body}</p>
@@ -243,27 +265,6 @@ export function ServicesPage() {
                 </a>
               </article>
             ))}
-          </div>
-        </div>
-      </section>
-      <section className="blue-band">
-        <div className="container band-grid">
-          <div className="band-number">01</div>
-          <div>
-            <p className="eyebrow light">
-              <span /> The Pathik approach
-            </p>
-            <h2>
-              Clarity before
-              <br />
-              <em>activity.</em>
-            </h2>
-          </div>
-          <div className="band-copy">
-            <p>We start with the right question, then build the right response around it.</p>
-            <a className="button button-outline" href="/contact">
-              Start a conversation <ArrowUpRight size={17} />
-            </a>
           </div>
         </div>
       </section>
