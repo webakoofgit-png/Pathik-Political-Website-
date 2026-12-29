@@ -370,6 +370,75 @@ h2 em {
   padding: 0;
   overflow: hidden;
 }
+.clients-section {
+  background: #eaf2ff;
+}
+.clients-before {
+  display: none;
+}
+.clients-heading {
+  align-items: end;
+}
+.clients-heading .section-note {
+  display: none;
+}
+.clients-heading h2 {
+  margin-top: 18px;
+  font-size: clamp(38px, 4vw, 58px);
+}
+.clients-heading h2 em {
+  color: var(--blue);
+  font-style: normal;
+}
+.clients-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 42px;
+}
+.client-card {
+  min-height: 190px;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #dce4ee;
+  position: relative;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.clients-section .client-card,
+.clients-section .client-card:nth-child(even) {
+  color: var(--ink) !important;
+  background: #fff !important;
+  border-color: #dce4ee !important;
+}
+.clients-section .client-card,
+.clients-section .client-card:nth-child(even) {
+  color: var(--ink) !important;
+  background: #fff !important;
+  border-color: #dce4ee !important;
+}
+.client-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 28px rgba(20, 45, 78, 0.1);
+}
+.client-index {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+.client-card h3 {
+  margin-top: 38px;
+  color: var(--ink);
+  font-size: 22px;
+  line-height: 1.1;
+}
+.client-card p {
+  margin-top: 12px;
+  color: #748399;
+  font-size: 13px;
+  line-height: 1.5;
+}
 .party-carousel-track {
   display: flex;
   flex-direction: row;
@@ -920,6 +989,9 @@ h2 em {
   padding: 58px 0;
   background: var(--soft);
   border-bottom: 1px solid #dfe5eb;
+}
+.strategy-later {
+  display: none;
 }
 .strategy-image {
   position: relative;
@@ -2224,6 +2296,9 @@ h2 em {
 }
 
 @media (max-width: 1100px) {
+  .clients-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
   .footer-modern {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     row-gap: 38px;
@@ -2240,6 +2315,16 @@ h2 em {
 }
 
 @media (max-width: 680px) {
+  .clients-grid {
+    grid-template-columns: 1fr;
+  }
+  .clients-heading {
+    display: block;
+  }
+  .clients-heading .section-note {
+    margin-top: 18px;
+    text-align: left;
+  }
   .site-header {
     padding-left: 14px;
     padding-right: 14px;

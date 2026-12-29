@@ -124,6 +124,12 @@ const partyLogos = [
   [shivsenaTwoLogo, "Shiv Sena"],
   [shivsenaLogo, "Shiv Sena"],
 ] as const;
+const clients = [
+  ["Maruti (Abba) Tupe", "Nagar Sevak"],
+  ["Sanjay Jagtap", "Jaswad, Tursungi & Tejuri Nagar Palika — 2026"],
+  ["Mauji Yadav", "Panchayat Samitee"],
+  ["Mayur Jagtap", "Yuva Sena Samanvayak, Pune — Baramati Lok Sabha"],
+] as const;
 
 function Index() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -242,6 +248,47 @@ function Index() {
           </div>
         </div>
       </section>
+      <section className="clients-section section-pad clients-before" id="clients">
+        <div className="container">
+          <div className="section-heading-row clients-heading">
+            <div>
+              <p className="eyebrow"><span /> Our clients</p>
+              <h2>People we have <em>worked with.</em></h2>
+            </div>
+            <p className="section-note">Trusted partnerships built through strategy, communication and meaningful public work.</p>
+          </div>
+          <div className="clients-grid">
+            {clients.map(([name, role], index) => (
+              <article className="client-card" key={name}>
+                <span className="client-index">0{index + 1}</span>
+                <h3>{name}</h3>
+                <p>{role}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+      <section className="strategy section-pad strategy-later">
+        <div className="container strategy-grid">
+          <div className="strategy-image">
+            <img
+              src="https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?auto=format&fit=crop&w=1100&q=85"
+              alt="People gathered in a civic discussion"
+            />
+            <span className="image-caption">Insight begins with listening.</span>
+          </div>
+          <div className="strategy-copy">
+            <p className="eyebrow"><span /> Why Pathik</p>
+            <h2>Strategic Guidance<br />for <em>Political Solutions.</em></h2>
+            <p>
+              Public life is layered. The answer rarely lives in one channel, one constituency or
+              one moment. PATHIK connects the dots — so your strategy is grounded, your narrative is
+              clear and your team knows what to do next.
+            </p>
+            <a className="button button-blue" href="#contact">Work with us <ArrowUpRight size={17} /></a>
+          </div>
+        </div>
+      </section>
       <section className="intro section-pad" id="about-us">
         <div className="container intro-grid">
           <div className="intro-photo">
@@ -341,6 +388,26 @@ function Index() {
             <a className="button button-blue" href="#contact">
               Work with us <ArrowUpRight size={17} />
             </a>
+          </div>
+        </div>
+      </section>
+      <section className="clients-section section-pad clients-after">
+        <div className="container">
+          <div className="section-heading-row clients-heading">
+            <div>
+              <p className="eyebrow"><span /> Our clients</p>
+              <h2>People we have <em>worked with.</em></h2>
+            </div>
+            <p className="section-note">Trusted partnerships built through strategy, communication and meaningful public work.</p>
+          </div>
+          <div className="clients-grid">
+            {clients.map(([name, role], index) => (
+              <article className="client-card" key={`after-${name}`}>
+                <span className="client-index">0{index + 1}</span>
+                <h3>{name}</h3>
+                <p>{role}</p>
+              </article>
+            ))}
           </div>
         </div>
       </section>
