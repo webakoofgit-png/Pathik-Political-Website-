@@ -19,6 +19,7 @@ import founderImage from "../assets/why pathik.png";
 import serviceBreadcrumbImage from "../assets/service breadcrumb.webp";
 import breadcrumbImage from "../assets/1200 by 600.webp";
 import mobileBreadcrumbImage from "../assets/breadcrumbb.webp";
+import caseStudyBreadcrumbImage from "../assets/casestudy breadcrumb.webp";
 import dmStrategyImage from "../assets/service/DM Strategy & Planning.webp";
 import onlineAdvertisementImage from "../assets/service/Online Advertisement.webp";
 import socialMediaImage from "../assets/service/Social Media Management.webp";
@@ -433,7 +434,13 @@ export function GenericPage({
     ],
   }[type];
   return (
-    <InnerPage eyebrow={content[0]} title={content[1]} accent={content[2]} intro={content[3]}>
+    <InnerPage
+      eyebrow={content[0]}
+      title={content[1]}
+      accent={content[2]}
+      intro={content[3]}
+      breadcrumbImage={type === "case-studies" ? caseStudyBreadcrumbImage : undefined}
+    >
       <section className="section-pad">
         <div className="container placeholder-grid">
           <div className="placeholder-panel">
