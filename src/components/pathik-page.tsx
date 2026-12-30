@@ -394,9 +394,9 @@ export function AboutPage() {
             <p className="eyebrow">The person behind PATHIK</p>
             <h2>Malhar <em>Pandey.</em></h2>
             <p>
-              PATHIK is a political strategy and communication agency built to help leaders and
-              organisations find clarity, confidence and purpose in public life. Malhar is also
-              the co-founder of MAKE.
+              Malhar Pandey is the founder of PATHIK, a political strategy and communication
+              agency built to help leaders and organisations find clarity, confidence and purpose
+              in public life. He is also the co-founder of MAKE.
             </p>
             <p>
               With a grounded understanding of people, politics and communication, he brings
