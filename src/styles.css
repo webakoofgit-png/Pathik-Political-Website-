@@ -1854,6 +1854,7 @@ h2 em {
   color: var(--ink);
   font-size: 17px;
   line-height: 1.7;
+  text-align: justify;
 }
 .founder-copy > p + p {
   margin-top: 20px;
