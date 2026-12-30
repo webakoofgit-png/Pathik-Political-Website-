@@ -22,6 +22,7 @@ import breadcrumbImage from "../assets/1200 by 600.webp";
 import mobileBreadcrumbImage from "../assets/breadcrumbb.webp";
 import caseStudyBreadcrumbImage from "../assets/casestudy breadcrumb.webp";
 import workBreadcrumbImage from "../assets/work breadcrumb.webp";
+import contactBreadcrumbImage from "../assets/contact breadcrumb.webp";
 import dmStrategyImage from "../assets/service/DM Strategy & Planning.webp";
 import onlineAdvertisementImage from "../assets/service/Online Advertisement.webp";
 import socialMediaImage from "../assets/service/Social Media Management.webp";
@@ -382,6 +383,7 @@ export function ContactPage() {
       title="Get a"
       accent="consultation."
       intro="Bring us the question you are asking. We will help you find the path forward."
+      breadcrumbImage={contactBreadcrumbImage}
     >
       <section className="section-pad contact-page">
         <div className="container contact-grid">
