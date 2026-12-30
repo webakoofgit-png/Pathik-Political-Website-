@@ -27,7 +27,6 @@ import websiteDevelopmentImage from "../assets/service/Website Development.webp"
 const navItems = [
   ["About Us", "/about-us"],
   ["Services", "/services"],
-  ["Campaigns", "/campaigns"],
   ["Case Studies", "/case-studies"],
   ["Our Work", "/our-work"],
   ["Insights", "/insights"],
@@ -149,7 +148,6 @@ export function PathikFooter() {
         <div className="footer-column">
           <h3>Resources</h3>
           <a href="/our-work">Our Work</a>
-          <a href="/campaigns">Campaigns</a>
           <a href="/insights">Insights</a>
           <a href="/contact">Get in touch</a>
         </div>
