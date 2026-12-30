@@ -206,7 +206,7 @@ export function InnerPage({
               </>
             ) : breadcrumbTitle === "SERVICES" ? (
               <>
-                <span>SERVICE</span><em>S</em>
+                <span>SERVICE</span><span>S</span>
               </>
             ) : (
               breadcrumbTitle
