@@ -288,11 +288,6 @@ export function ServicesPage() {
     >
       <section className="section-pad services">
         <div className="container">
-          <div className="services-page-intro">
-            <p className="eyebrow"><span /> End-to-end political consulting</p>
-            <h2>From insight to <em>impact.</em></h2>
-            <p>We bring research, strategy, field intelligence, communication and execution together to help leaders and organisations make better public decisions.</p>
-          </div>
           <div className="services-grid">
             {serviceList.map(([, title, body, image]) => (
               <article className="service-card" key={title}>
