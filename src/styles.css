@@ -1797,13 +1797,13 @@ h2 em {
 }
 .founder-section {
   background: #fff;
-  margin-top: 24px;
+  margin-top: 0;
 }
 .founder-section .container {
   width: min(1500px, calc(100% - 64px));
 }
 .founder-section.section-pad {
-  padding: 58px 0;
+  padding: 32px 0;
 }
 .founder-grid {
   display: grid;
