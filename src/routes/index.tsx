@@ -4,7 +4,6 @@ import {
   ArrowUpRight,
   BarChart3,
   BriefcaseBusiness,
-  ChevronDown,
   Facebook,
   Globe2,
   Instagram,
@@ -133,7 +132,6 @@ const clients = [
 
 function Index() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [servicesOpen, setServicesOpen] = useState(false);
   return (
     <main className="site-shell">
       <header className="site-header">
@@ -148,38 +146,13 @@ function Index() {
           <a href="/" className="active">
             Home
           </a>
-          {navItems.map((item) =>
-            item === "Services" ? (
-              <div className={servicesOpen ? "nav-dropdown is-open" : "nav-dropdown"} key={item}>
-                <a
-                  href="/services"
-                  className="nav-dropdown-trigger"
-                  onClick={(event) => {
-                    if (window.innerWidth <= 680) {
-                      event.preventDefault();
-                      setServicesOpen((open) => !open);
-                    }
-                  }}
-                >
-                  Services <ChevronDown size={13} />
-                </a>
-                <div className="nav-dropdown-menu">
-                  {services.map(([, title]) => (
-                    <a href="/services" key={title}>
-                      {title}
-                    </a>
-                  ))}
-                </div>
-              </div>
-            ) : (
-              <a href={`/${item.toLowerCase().replaceAll(" ", "-")}`} key={item}>
-                {item}
-                {["Campaigns", "Insights"].includes(item) && <ChevronDown size={13} />}
-              </a>
-            ),
-          )}
+          {navItems.map((item) => (
+            <a href={`/${item.toLowerCase().replaceAll(" ", "-")}`} key={item}>
+              {item}
+            </a>
+          ))}
           <a href="/contact" className="nav-contact">
-            Contact <ArrowUpRight size={14} />
+            Contact
           </a>
         </nav>
         <div className="header-social-links" aria-label="Social links">
