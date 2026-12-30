@@ -167,7 +167,7 @@ export function PathikFooter() {
           <div className="footer-socials">
             <a href="/contact" aria-label="Instagram"><Instagram size={20} /></a>
             <a href="/contact" aria-label="Facebook"><Facebook size={18} /></a>
-            <a href="mailto:hello@pathik.in" aria-label="Email">@</a>
+            <a href="/contact" aria-label="LinkedIn"><Linkedin size={18} /></a>
           </div>
         </div>
         <div className="footer-column">
