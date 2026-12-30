@@ -2052,6 +2052,7 @@ h2 em {
     align-items: stretch;
     gap: 0;
     margin: 0;
+    font-size: 16px;
   }
   .main-nav.is-open {
     display: flex;
@@ -2059,6 +2060,8 @@ h2 em {
   .main-nav a {
     height: 44px;
     justify-content: space-between;
+    font-size: 16px;
+    font-weight: 600;
   }
   .main-nav .nav-contact {
     justify-content: flex-start;
