@@ -444,8 +444,8 @@ function Index() {
               <a href="#contact" aria-label="Facebook">
                 <Facebook size={18} />
               </a>
-              <a href="mailto:hello@pathik.in" aria-label="Email">
-                @
+              <a href="#contact" aria-label="LinkedIn">
+                <Linkedin size={18} />
               </a>
             </div>
           </div>
