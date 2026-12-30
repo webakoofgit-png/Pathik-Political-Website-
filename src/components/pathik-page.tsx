@@ -210,6 +210,10 @@ export function InnerPage({
               <>
                 <span>SERVICE</span><span>S</span>
               </>
+            ) : breadcrumbTitle === "OUR WORK" ? (
+              <>
+                <span>OUR</span> <em>WORK</em>
+              </>
             ) : (
               breadcrumbTitle
             )}
@@ -462,8 +466,10 @@ export function GenericPage({
             ? workBreadcrumbImage
             : undefined
       }
-      hideHeroText={type === "case-studies"}
-      breadcrumbTitle={type === "case-studies" ? "CASE STUDIES" : undefined}
+      hideHeroText={type === "case-studies" || type === "our-work"}
+      breadcrumbTitle={
+        type === "case-studies" ? "CASE STUDIES" : type === "our-work" ? "OUR WORK" : undefined
+      }
     >
       <section className="section-pad">
         <div className="container placeholder-grid">
