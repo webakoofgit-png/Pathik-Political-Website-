@@ -2061,8 +2061,9 @@ h2 em {
     justify-content: space-between;
   }
   .main-nav .nav-contact {
-    justify-content: center;
-    margin: 8px 0 0;
+    justify-content: flex-start;
+    margin: 0;
+    padding: 0;
   }
   .hero {
     min-height: 610px;
