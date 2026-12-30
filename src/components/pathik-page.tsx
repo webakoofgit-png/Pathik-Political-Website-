@@ -13,7 +13,6 @@ import {
   Menu,
   MessageSquareText,
   Phone,
-  Clock3,
   X,
 } from "lucide-react";
 import { useState } from "react";
@@ -410,11 +409,6 @@ export function ContactPage() {
             <h3>Email Us</h3>
             <p>Send us your project details and requirements</p>
             <a href="mailto:hello@pathik.in">hello@pathik.in</a>
-          </article>
-          <article className="contact-info-card">
-            <div className="contact-info-icon"><Clock3 size={25} /></div>
-            <h3>Business Hours</h3>
-            <p>Monday - Saturday<br />9:30 AM - 6:30 PM<br />Sunday: Closed</p>
           </article>
         </div>
         <div className="container contact-grid">
