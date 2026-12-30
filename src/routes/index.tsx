@@ -475,7 +475,7 @@ function Index() {
               <strong>Email:</strong> <a href="mailto:hello@pathik.in">hello@pathik.in</a>
             </p>
             <p>
-              <strong>Phone:</strong> <a href="tel:+919876543210">+91 98765 43210</a>
+              <strong>Phone:</strong> <a href="tel:+917517018080">+91 751 701 8080</a>
             </p>
             <p>
               <strong>Address:</strong> 1st Floor, Anand Complex, Pune - Solapur Rd, near Ambika
