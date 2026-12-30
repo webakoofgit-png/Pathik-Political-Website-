@@ -204,6 +204,10 @@ export function InnerPage({
               <>
                 <span>CASE</span> <em>STUDIES</em>
               </>
+            ) : breadcrumbTitle === "SERVICES" ? (
+              <>
+                <span>SERVICE</span><em>S</em>
+              </>
             ) : (
               breadcrumbTitle
             )}
@@ -237,6 +241,7 @@ export function ServicesPage() {
       intro="From the first question to the final result, PATHIK brings strategy, communication and execution into one clear frame."
       breadcrumbImage={serviceBreadcrumbImage}
       hideHeroText
+      breadcrumbTitle="SERVICES"
     >
       <section className="section-pad services">
         <div className="container">
