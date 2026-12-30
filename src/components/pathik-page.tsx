@@ -21,6 +21,7 @@ import serviceBreadcrumbImage from "../assets/service breadcrumb.webp";
 import breadcrumbImage from "../assets/1200 by 600.webp";
 import mobileBreadcrumbImage from "../assets/breadcrumbb.webp";
 import caseStudyBreadcrumbImage from "../assets/casestudy breadcrumb.webp";
+import workBreadcrumbImage from "../assets/work breadcrumb.webp";
 import dmStrategyImage from "../assets/service/DM Strategy & Planning.webp";
 import onlineAdvertisementImage from "../assets/service/Online Advertisement.webp";
 import socialMediaImage from "../assets/service/Social Media Management.webp";
@@ -454,7 +455,13 @@ export function GenericPage({
       title={content[1]}
       accent={content[2]}
       intro={content[3]}
-      breadcrumbImage={type === "case-studies" ? caseStudyBreadcrumbImage : undefined}
+      breadcrumbImage={
+        type === "case-studies"
+          ? caseStudyBreadcrumbImage
+          : type === "our-work"
+            ? workBreadcrumbImage
+            : undefined
+      }
       hideHeroText={type === "case-studies"}
       breadcrumbTitle={type === "case-studies" ? "CASE STUDIES" : undefined}
     >
