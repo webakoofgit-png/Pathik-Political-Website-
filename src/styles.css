@@ -1683,6 +1683,7 @@ h2 em {
   color: var(--ink);
   font-size: 18px;
   line-height: 1.72;
+  text-align: justify;
 }
 .about-feature-copy > p + p {
   margin-top: 26px;
