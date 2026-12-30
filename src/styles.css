@@ -1820,7 +1820,7 @@ h2 em {
   grid-row: 1;
 }
 .founder-image {
-  height: 360px;
+  height: 500px;
   overflow: hidden;
 }
 .founder-image img {
@@ -2326,7 +2326,7 @@ h2 em {
     width: calc(100% - 36px);
   }
   .founder-image {
-    height: 320px;
+    height: 420px;
   }
   .founder-copy {
     margin-top: 42px;
