@@ -126,7 +126,7 @@ const partyLogos = [
 ] as const;
 const clients = [
   ["Maruti (Abba) Tupe", "Nagar Sevak"],
-  ["Sanjay Jagtap", "Jaswad, Tursungi & Tejuri Nagar Palika — 2026"],
+  ["Sanjay Jagtap", "Saswad, Fursungi & Jejuri Nagar Palika — 2026"],
   ["Mauji Yadav", "Panchayat Samitee"],
   ["Mayur Jagtap", "Yuva Sena Samanvayak, Pune — Baramati Lok Sabha"],
 ] as const;
