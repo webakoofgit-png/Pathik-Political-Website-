@@ -396,9 +396,9 @@ export function AboutPage() {
             <p className="eyebrow">The person behind PATHIK</p>
             <h2>Vikram <em>Gaikwad.</em></h2>
             <p>
-              Vikram Gaikwad is the founder of PATHIK, a political strategy and communication
-              agency built to help leaders and organisations find clarity, confidence and purpose
-              in public life, and the co-founder of MAKE.
+              PATHIK is a political strategy and communication agency built to help leaders and
+              organisations find clarity, confidence and purpose in public life. Vikram is also
+              the co-founder of MAKE.
             </p>
             <p>
               With a grounded understanding of people, politics and communication, he brings
