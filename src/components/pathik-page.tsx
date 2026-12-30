@@ -8,8 +8,12 @@ import {
   Globe2,
   Instagram,
   Linkedin,
+  Mail,
+  MapPin,
   Menu,
   MessageSquareText,
+  Phone,
+  Clock3,
   X,
 } from "lucide-react";
 import { useState } from "react";
@@ -388,6 +392,31 @@ export function ContactPage() {
       breadcrumbTitle="CONTACT"
     >
       <section className="section-pad contact-page">
+        <div className="container contact-info-grid">
+          <article className="contact-info-card">
+            <div className="contact-info-icon"><MapPin size={25} /></div>
+            <h3>Our Office</h3>
+            <p>1st Floor, Anand Complex, Pune - Solapur Rd, near Ambika Jewellers, Loni Kalbhor, Pune, Maharashtra 412201</p>
+            <a href="https://www.google.com/maps/search/?api=1&query=1st+Floor+Anand+Complex+Pune+Solapur+Road+Loni+Kalbhor+Pune+Maharashtra+412201" target="_blank" rel="noreferrer">View on Map</a>
+          </article>
+          <article className="contact-info-card">
+            <div className="contact-info-icon"><Phone size={25} /></div>
+            <h3>Call Us</h3>
+            <p>For immediate assistance and project enquiries</p>
+            <a href="tel:+919876543210">+91 98765 43210</a>
+          </article>
+          <article className="contact-info-card">
+            <div className="contact-info-icon"><Mail size={25} /></div>
+            <h3>Email Us</h3>
+            <p>Send us your project details and requirements</p>
+            <a href="mailto:hello@pathik.in">hello@pathik.in</a>
+          </article>
+          <article className="contact-info-card">
+            <div className="contact-info-icon"><Clock3 size={25} /></div>
+            <h3>Business Hours</h3>
+            <p>Monday - Saturday<br />9:30 AM - 6:30 PM<br />Sunday: Closed</p>
+          </article>
+        </div>
         <div className="container contact-grid">
           <div>
             <p className="eyebrow">
