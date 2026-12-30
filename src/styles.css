@@ -2088,6 +2088,9 @@ h2 em {
   .inner-hero {
     min-height: 400px;
   }
+  .inner-hero.image-only {
+    min-height: 220px;
+  }
   .about-copy-grid,
   .contact-grid,
   .placeholder-grid {
