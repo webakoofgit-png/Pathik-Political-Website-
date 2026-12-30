@@ -19,7 +19,7 @@ import { useState } from "react";
 import bannerImage from "../assets/banner main.webp";
 import pathikLogo from "../assets/pathik.png";
 import aboutPageImage from "../assets/about page.webp";
-import founderImage from "../assets/why pathik.png";
+import founderImage from "../assets/founders/malhar pandey.jpeg";
 import serviceBreadcrumbImage from "../assets/service breadcrumb.webp";
 import breadcrumbImage from "../assets/1200 by 600.webp";
 import mobileBreadcrumbImage from "../assets/breadcrumbb.webp";
@@ -389,9 +389,6 @@ export function AboutPage() {
       </section>
       <section className="founder-section section-pad">
         <div className="container founder-grid">
-          <div className="founder-image">
-            <img src={founderImage} alt="Malhar Pandey, founder of PATHIK" />
-          </div>
           <div className="founder-copy">
             <p className="eyebrow">The person behind PATHIK</p>
             <h2>Malhar <em>Pandey.</em></h2>
@@ -404,6 +401,9 @@ export function AboutPage() {
               With a grounded understanding of people, politics and communication, he brings
               strategy and meaningful execution together to create lasting public impact.
             </p>
+          </div>
+          <div className="founder-image">
+            <img src={founderImage} alt="Malhar Pandey, founder of PATHIK" />
           </div>
         </div>
       </section>
