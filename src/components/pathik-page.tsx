@@ -3,7 +3,6 @@ import {
   BarChart3,
   BriefcaseBusiness,
   Check,
-  ChevronDown,
   Facebook,
   Globe2,
   Instagram,
@@ -64,29 +63,13 @@ export function PathikHeader() {
       </a>
       <nav className={menuOpen ? "main-nav is-open" : "main-nav"} aria-label="Primary navigation">
         <a href="/">Home</a>
-        {navItems.map(([label, path]) =>
-          label === "Services" ? (
-            <div className="nav-dropdown" key={path}>
-              <a href={path} className="nav-dropdown-trigger">
-                Services <ChevronDown size={13} />
-              </a>
-              <div className="nav-dropdown-menu">
-                {serviceList.map(([, title]) => (
-                  <a href="/services" key={title}>
-                    {title}
-                  </a>
-                ))}
-              </div>
-            </div>
-          ) : (
-            <a href={path} key={path}>
-              {label}
-              {["Campaigns", "Insights"].includes(label) && <ChevronDown size={13} />}
-            </a>
-          ),
-        )}
+        {navItems.map(([label, path]) => (
+          <a href={path} key={path}>
+            {label}
+          </a>
+        ))}
         <a href="/contact" className="nav-contact">
-          Contact <ArrowUpRight size={14} />
+          Contact
         </a>
       </nav>
       <div className="header-social-links" aria-label="Social links">
