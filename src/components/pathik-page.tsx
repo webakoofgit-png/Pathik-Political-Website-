@@ -20,6 +20,7 @@ import bannerImage from "../assets/banner main.webp";
 import pathikLogo from "../assets/pathik.png";
 import aboutPageImage from "../assets/about page.webp";
 import founderImage from "../assets/founders/malhar pandey.jpeg";
+import vikramFounderImage from "../assets/why pathik.png";
 import serviceBreadcrumbImage from "../assets/service breadcrumb.webp";
 import breadcrumbImage from "../assets/1200 by 600.webp";
 import mobileBreadcrumbImage from "../assets/breadcrumbb.webp";
@@ -404,6 +405,25 @@ export function AboutPage() {
           </div>
           <div className="founder-image">
             <img src={founderImage} alt="Malhar Pandey, founder of PATHIK" />
+          </div>
+        </div>
+      </section>
+      <section className="founder-section section-pad">
+        <div className="container founder-grid">
+          <div className="founder-copy">
+            <p className="eyebrow">The person behind PATHIK</p>
+            <h2>Vikram <em>Gaikwad.</em></h2>
+            <p>
+              Vikram Gaikwad brings a grounded understanding of people, politics and communication
+              to PATHIK, helping turn strategic thinking into meaningful public impact.
+            </p>
+            <p>
+              His experience and perspective continue to strengthen the agency's approach to clear,
+              confident and purposeful public communication.
+            </p>
+          </div>
+          <div className="founder-image">
+            <img src={vikramFounderImage} alt="Vikram Gaikwad" />
           </div>
         </div>
       </section>
