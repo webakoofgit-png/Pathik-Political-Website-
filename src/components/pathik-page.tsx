@@ -411,8 +411,8 @@ export function ContactPage() {
             <a href="mailto:hello@pathik.in">hello@pathik.in</a>
           </article>
         </div>
-        <div className="container contact-grid">
-          <div>
+        <div className="container contact-lower-grid">
+          <div className="contact-form-shell">
             <p className="eyebrow">
               <span /> Tell us what matters
             </p>
@@ -431,6 +431,8 @@ export function ContactPage() {
             </p>
           </div>
           <form className="contact-form" onSubmit={(event) => event.preventDefault()}>
+            <h2>Get in Touch</h2>
+            <p>Tell us about your political communication goals and our team will get back to you.</p>
             <label>
               Name
               <input placeholder="Your name" />
@@ -447,6 +449,23 @@ export function ContactPage() {
               Send enquiry <ArrowUpRight size={17} />
             </button>
           </form>
+          <aside className="contact-map-card">
+            <h2>Find Us</h2>
+            <p>Visit our office for detailed project discussions and consultations.</p>
+            <iframe
+              title="PATHIK office location"
+              src="https://www.google.com/maps?q=1st+Floor+Anand+Complex+Pune+Solapur+Road+Loni+Kalbhor+Pune+Maharashtra+412201&output=embed"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+            <div className="contact-map-note">
+              <MapPin size={18} />
+              <div>
+                <h3>Directions</h3>
+                <p>1st Floor, Anand Complex, Pune - Solapur Rd, near Ambika Jewellers, Loni Kalbhor, Pune, Maharashtra 412201</p>
+              </div>
+            </div>
+          </aside>
         </div>
       </section>
     </InnerPage>
