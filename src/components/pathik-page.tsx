@@ -442,6 +442,7 @@ export function GenericPage({
       intro={content[3]}
       breadcrumbImage={type === "case-studies" ? caseStudyBreadcrumbImage : undefined}
       hideHeroText={type === "case-studies"}
+      breadcrumbTitle={type === "case-studies" ? "CASE STUDIES" : undefined}
     >
       <section className="section-pad">
         <div className="container placeholder-grid">
