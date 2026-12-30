@@ -117,7 +117,7 @@ button {
   color: var(--yellow);
 }
 .main-nav .active {
-  color: #fff;
+  color: inherit;
 }
 .main-nav .nav-contact {
   background: transparent;
