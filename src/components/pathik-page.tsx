@@ -41,16 +41,49 @@ const navItems = [
 const serviceList = [
   [
     BarChart3,
-    "DM Strategy & Planning",
-    "Build a clear digital roadmap by defining the right audience, message, channels and measurable goals for every stage of your public journey.",
+    "Political Intelligence & Research",
+    "Understand the political landscape through constituency research, issue mapping, stakeholder inputs and structured public sentiment insights.",
     dmStrategyImage,
   ],
-  [Globe2, "Social Media Management", "Keep your public conversation active with relevant content, consistent storytelling, community engagement and timely responses across platforms.", socialMediaImage],
-  [BriefcaseBusiness, "Website Development", "Create a strong, credible digital home that presents your work, vision and public presence clearly while making information easy to find.", websiteDevelopmentImage],
+  [BarChart3, "Data Analytics & Insights", "Turn electoral, survey and field data into clear dashboards, reports and actionable insights for sharper decisions.", dmStrategyImage],
+  [BriefcaseBusiness, "Electoral Campaign Management", "Plan, coordinate and optimise every moving part of an election campaign across constituencies, teams and timelines.", websiteDevelopmentImage],
+  [Globe2, "Ground Intelligence & Field Operations", "Bring the voice of the ground into strategy with booth-level feedback, field research, local issue tracking and rapid reporting.", socialMediaImage],
+  [MessageSquareText, "Political Communication & Narrative", "Shape a clear public narrative through message architecture, speech inputs, issue positioning and region-specific communication.", onlineAdvertisementImage],
+  [Globe2, "Digital & Social Media Campaigns", "Build a consistent digital presence with content planning, platform strategy, social listening, community engagement and performance tracking.", socialMediaImage],
+  [
+    BarChart3,
+    "Media Monitoring & Reputation",
+    "Track the conversation across print, television and digital media, identify emerging narratives and respond with clarity and speed.",
+    onlineAdvertisementImage,
+  ],
+  [
+    BriefcaseBusiness,
+    "Governance Feedback & Advisory",
+    "Create feedback systems that help leaders understand public needs, measure delivery and stay connected to citizens after the election.",
+    websiteDevelopmentImage,
+  ],
   [
     MessageSquareText,
-    "Online Advertisement",
-    "Reach the right audiences with focused digital campaigns designed to build awareness, strengthen your message and encourage meaningful action.",
+    "Policy Formulation & Analysis",
+    "Translate research and public priorities into practical policy ideas, briefs and communication that people can understand and trust.",
+    dmStrategyImage,
+  ],
+  [
+    Globe2,
+    "Events & Public Outreach",
+    "Design and execute meaningful public engagements, meetings and outreach programmes that build visibility and real community connection.",
+    socialMediaImage,
+  ],
+  [
+    BriefcaseBusiness,
+    "Candidate Branding & Digital Presence",
+    "Build a credible, distinctive public identity across websites, social platforms, campaigns and every important public touchpoint.",
+    websiteDevelopmentImage,
+  ],
+  [
+    MessageSquareText,
+    "Online Advertising & Performance",
+    "Reach the right audiences with focused digital campaigns, creative testing and performance-led optimisation that drives meaningful action.",
     onlineAdvertisementImage,
   ],
 ] as const;
@@ -255,6 +288,11 @@ export function ServicesPage() {
     >
       <section className="section-pad services">
         <div className="container">
+          <div className="services-page-intro">
+            <p className="eyebrow"><span /> End-to-end political consulting</p>
+            <h2>From insight to <em>impact.</em></h2>
+            <p>We bring research, strategy, field intelligence, communication and execution together to help leaders and organisations make better public decisions.</p>
+          </div>
           <div className="services-grid">
             {serviceList.map(([, title, body, image]) => (
               <article className="service-card" key={title}>
