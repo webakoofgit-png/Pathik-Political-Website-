@@ -390,14 +390,14 @@ export function AboutPage() {
       <section className="founder-section section-pad">
         <div className="container founder-grid">
           <div className="founder-image">
-            <img src={founderImage} alt="Vikram Gaikwad, founder of PATHIK" />
+            <img src={founderImage} alt="Malhar Pandey, founder of PATHIK" />
           </div>
           <div className="founder-copy">
             <p className="eyebrow">The person behind PATHIK</p>
-            <h2>Vikram <em>Gaikwad.</em></h2>
+            <h2>Malhar <em>Pandey.</em></h2>
             <p>
               PATHIK is a political strategy and communication agency built to help leaders and
-              organisations find clarity, confidence and purpose in public life. Vikram is also
+              organisations find clarity, confidence and purpose in public life. Malhar is also
               the co-founder of MAKE.
             </p>
             <p>
