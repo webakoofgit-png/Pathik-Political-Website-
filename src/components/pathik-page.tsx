@@ -409,7 +409,7 @@ export function AboutPage() {
         </div>
       </section>
       <section className="founder-section section-pad">
-        <div className="container founder-grid">
+        <div className="container founder-grid founder-grid-reverse">
           <div className="founder-copy">
             <p className="eyebrow">The person behind PATHIK</p>
             <h2>Vikram <em>Gaikwad.</em></h2>

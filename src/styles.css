@@ -1811,6 +1811,14 @@ h2 em {
   gap: 64px;
   align-items: center;
 }
+.founder-grid-reverse .founder-copy {
+  grid-column: 2;
+  grid-row: 1;
+}
+.founder-grid-reverse .founder-image {
+  grid-column: 1;
+  grid-row: 1;
+}
 .founder-image {
   height: 360px;
   overflow: hidden;
@@ -2308,6 +2316,11 @@ h2 em {
   }
   .founder-grid {
     display: block;
+  }
+  .founder-grid-reverse .founder-copy,
+  .founder-grid-reverse .founder-image {
+    grid-column: auto;
+    grid-row: auto;
   }
   .founder-section .container {
     width: calc(100% - 36px);
