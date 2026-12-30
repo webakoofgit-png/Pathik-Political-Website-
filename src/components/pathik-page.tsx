@@ -391,7 +391,7 @@ export function AboutPage() {
       <section className="founder-section section-pad">
         <div className="container founder-grid">
           <div className="founder-copy">
-            <p className="eyebrow">The person behind PATHIK</p>
+            <p className="eyebrow">Founder of PATHIK</p>
             <h2>Malhar <em>Pandey.</em></h2>
             <p>
               Malhar Pandey is the founder of PATHIK, a political strategy and communication
@@ -411,7 +411,7 @@ export function AboutPage() {
       <section className="founder-section section-pad">
         <div className="container founder-grid founder-grid-reverse">
           <div className="founder-copy">
-            <p className="eyebrow">The person behind PATHIK</p>
+            <p className="eyebrow">Co-founder of PATHIK</p>
             <h2>Vikram <em>Gaikwad.</em></h2>
             <p>
               Vikram Gaikwad is the co-founder of PATHIK. He brings a grounded understanding of
