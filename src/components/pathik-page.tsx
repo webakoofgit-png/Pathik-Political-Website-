@@ -29,7 +29,6 @@ const navItems = [
   ["Services", "/services"],
   ["Case Studies", "/case-studies"],
   ["Our Work", "/our-work"],
-  ["Insights", "/insights"],
 ] as const;
 
 const serviceList = [
@@ -143,12 +142,10 @@ export function PathikFooter() {
           <a href="/about-us">About Us</a>
           <a href="/services">Services</a>
           <a href="/case-studies">Case Studies</a>
-          <a href="/insights">Insights</a>
         </div>
         <div className="footer-column">
           <h3>Resources</h3>
           <a href="/our-work">Our Work</a>
-          <a href="/insights">Insights</a>
           <a href="/contact">Get in touch</a>
         </div>
         <div className="footer-column footer-contact">
