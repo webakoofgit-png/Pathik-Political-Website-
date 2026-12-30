@@ -1509,6 +1509,28 @@ h2 em {
 .footer-bottom a:hover {
   color: var(--yellow);
 }
+.footer-bottom a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.back-to-top-arrow {
+  width: 24px;
+  height: 24px;
+  stroke-width: 2.5;
+  animation: back-to-top-blink 1s ease-in-out infinite;
+}
+@keyframes back-to-top-blink {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: translateY(3px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
 .inner-hero {
   min-height: 470px;
   position: relative;

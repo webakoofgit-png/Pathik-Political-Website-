@@ -485,7 +485,7 @@ function Index() {
         <div className="container footer-bottom">
           <span>© 2026 PATHIK. All rights reserved.</span>
           <span>Political consulting & strategic communication</span>
-            <a href="#top">Back to top <ArrowUp size={13} /></a>
+            <a href="#top">Back to top <ArrowUp className="back-to-top-arrow" /></a>
         </div>
       </footer>
     </main>
