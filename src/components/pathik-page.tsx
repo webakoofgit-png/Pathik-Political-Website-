@@ -389,26 +389,6 @@ export function AboutPage() {
         </div>
       </section>
       <section className="founder-section section-pad">
-        <div className="container founder-grid">
-          <div className="founder-copy">
-            <p className="eyebrow">Founder of PATHIK</p>
-            <h2>Malhar <em>Pandey</em></h2>
-            <p>
-              Malhar Pandey is the founder of PATHIK, a political strategy and communication
-              agency built to help leaders and organisations find clarity, confidence and purpose
-              in public life.
-            </p>
-            <p>
-              With a grounded understanding of people, politics and communication, he brings
-              strategy and meaningful execution together to create lasting public impact.
-            </p>
-          </div>
-          <div className="founder-image">
-            <img src={founderImage} alt="Malhar Pandey, founder of PATHIK" />
-          </div>
-        </div>
-      </section>
-      <section className="founder-section section-pad">
         <div className="container founder-grid founder-grid-reverse">
           <div className="founder-copy">
             <p className="eyebrow">Co-founder of PATHIK</p>
@@ -425,6 +405,26 @@ export function AboutPage() {
           </div>
           <div className="founder-image">
             <img src={vikramFounderImage} alt="Vikram Gaikwad" />
+          </div>
+        </div>
+      </section>
+      <section className="founder-section section-pad">
+        <div className="container founder-grid">
+          <div className="founder-copy">
+            <p className="eyebrow">Founder of PATHIK</p>
+            <h2>Malhar <em>Pandey</em></h2>
+            <p>
+              Malhar Pandey is the founder of PATHIK, a political strategy and communication
+              agency built to help leaders and organisations find clarity, confidence and purpose
+              in public life.
+            </p>
+            <p>
+              With a grounded understanding of people, politics and communication, he brings
+              strategy and meaningful execution together to create lasting public impact.
+            </p>
+          </div>
+          <div className="founder-image">
+            <img src={founderImage} alt="Malhar Pandey, founder of PATHIK" />
           </div>
         </div>
       </section>
