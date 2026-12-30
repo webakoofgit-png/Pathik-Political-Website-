@@ -384,6 +384,7 @@ export function ContactPage() {
       accent="consultation."
       intro="Bring us the question you are asking. We will help you find the path forward."
       breadcrumbImage={contactBreadcrumbImage}
+      hideHeroText
     >
       <section className="section-pad contact-page">
         <div className="container contact-grid">
