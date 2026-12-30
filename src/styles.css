@@ -123,8 +123,8 @@ button {
   background: transparent;
   color: #fff;
   height: auto;
-  padding: 13px 17px;
-  margin-left: 4px;
+  padding: 0;
+  margin-left: 0;
 }
 .main-nav .nav-contact:hover {
   color: var(--yellow);
