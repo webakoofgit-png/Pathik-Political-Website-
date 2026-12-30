@@ -1410,7 +1410,8 @@ h2 em {
 }
 .footer-modern {
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 28px;
+  column-gap: 0;
+  row-gap: 28px;
   padding-bottom: 42px;
 }
 .footer-brand {
