@@ -51,6 +51,7 @@ const serviceList = [
 
 export function PathikHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const currentPath = typeof window !== "undefined" ? window.location.pathname : "";
   return (
     <header className="site-header">
       <a className="logo-link" href="/">
@@ -61,13 +62,13 @@ export function PathikHeader() {
         />
       </a>
       <nav className={menuOpen ? "main-nav is-open" : "main-nav"} aria-label="Primary navigation">
-        <a href="/">Home</a>
+        <a href="/" className={currentPath === "/" ? "active" : undefined}>Home</a>
         {navItems.map(([label, path]) => (
-          <a href={path} key={path}>
+          <a href={path} className={currentPath === path ? "active" : undefined} key={path}>
             {label}
           </a>
         ))}
-        <a href="/contact" className="nav-contact">
+        <a href="/contact" className={`nav-contact${currentPath === "/contact" ? " active" : ""}`}>
           Contact
         </a>
       </nav>

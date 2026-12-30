@@ -117,7 +117,7 @@ button {
   color: var(--yellow);
 }
 .main-nav .active {
-  color: inherit;
+  color: var(--yellow);
 }
 .main-nav .nav-contact {
   background: transparent;
@@ -129,6 +129,9 @@ button {
 .main-nav .nav-contact:hover {
   color: var(--yellow);
   background: transparent;
+}
+.main-nav .nav-contact.active {
+  color: var(--yellow);
 }
 .nav-dropdown {
   position: relative;

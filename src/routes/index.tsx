@@ -132,6 +132,7 @@ const clients = [
 
 function Index() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const currentPath = typeof window !== "undefined" ? window.location.pathname : "/";
   return (
     <main className="site-shell">
       <header className="site-header">
@@ -143,15 +144,19 @@ function Index() {
           />
         </a>
         <nav className={menuOpen ? "main-nav is-open" : "main-nav"} aria-label="Primary navigation">
-          <a href="/" className="active">
+          <a href="/" className={currentPath === "/" ? "active" : undefined}>
             Home
           </a>
           {navItems.map((item) => (
-            <a href={`/${item.toLowerCase().replaceAll(" ", "-")}`} key={item}>
+            <a
+              href={`/${item.toLowerCase().replaceAll(" ", "-")}`}
+              className={currentPath === `/${item.toLowerCase().replaceAll(" ", "-")}` ? "active" : undefined}
+              key={item}
+            >
               {item}
             </a>
           ))}
-          <a href="/contact" className="nav-contact">
+          <a href="/contact" className={`nav-contact${currentPath === "/contact" ? " active" : ""}`}>
             Contact
           </a>
         </nav>
