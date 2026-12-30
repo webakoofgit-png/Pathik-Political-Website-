@@ -1866,6 +1866,13 @@ h2 em {
 .contact-page {
   background: var(--soft);
 }
+.contact-address {
+  max-width: 500px;
+  margin-top: 24px;
+  color: #66758a;
+  font-size: 14px;
+  line-height: 1.7;
+}
 .contact-form {
   display: flex;
   flex-direction: column;

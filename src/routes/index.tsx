@@ -478,7 +478,8 @@ function Index() {
               <strong>Phone:</strong> <a href="tel:+919876543210">+91 98765 43210</a>
             </p>
             <p>
-              <strong>Address:</strong> Pune, Maharashtra, India
+              <strong>Address:</strong> 1st Floor, Anand Complex, Pune - Solapur Rd, near Ambika
+              Jewellers, Loni Kalbhor, Pune, Maharashtra 412201
             </p>
           </div>
         </div>

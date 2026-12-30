@@ -157,7 +157,7 @@ export function PathikFooter() {
           <h3>Get in touch</h3>
           <p><strong>Email:</strong> <a href="mailto:hello@pathik.in">hello@pathik.in</a></p>
           <p><strong>Phone:</strong> <a href="tel:+919876543210">+91 98765 43210</a></p>
-          <p><strong>Address:</strong> Pune, Maharashtra, India</p>
+          <p><strong>Address:</strong> 1st Floor, Anand Complex, Pune - Solapur Rd, near Ambika Jewellers, Loni Kalbhor, Pune, Maharashtra 412201</p>
         </div>
       </div>
       <div className="container footer-bottom">
@@ -401,6 +401,10 @@ export function ContactPage() {
             <p className="intro-copy">
               Whether you are preparing for a campaign, shaping a public narrative or looking for a
               fresh perspective, our team is ready to listen.
+            </p>
+            <p className="contact-address">
+              <strong>Address:</strong> 1st Floor, Anand Complex, Pune - Solapur Rd, near Ambika
+              Jewellers, Loni Kalbhor, Pune, Maharashtra 412201
             </p>
           </div>
           <form className="contact-form" onSubmit={(event) => event.preventDefault()}>
