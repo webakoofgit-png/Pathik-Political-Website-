@@ -1888,7 +1888,7 @@ h2 em {
   margin: 0 auto 26px;
   border-radius: 50%;
   color: #fff;
-  background: linear-gradient(135deg, var(--navy), #d19a00);
+  background: var(--blue);
 }
 .contact-info-card h3 {
   margin-bottom: 18px;
@@ -1972,7 +1972,7 @@ h2 em {
   display: flex;
   gap: 12px;
   padding: 24px;
-  color: var(--yellow);
+  color: var(--blue);
 }
 .contact-map-note h3 {
   margin-bottom: 6px;
