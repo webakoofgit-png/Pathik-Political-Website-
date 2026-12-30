@@ -199,7 +199,15 @@ export function InnerPage({
         }
       >
         {breadcrumbTitle ? (
-          <h1 className="inner-breadcrumb-title">{breadcrumbTitle}</h1>
+          <h1 className="inner-breadcrumb-title">
+            {breadcrumbTitle === "CASE STUDIES" ? (
+              <>
+                <span>CASE</span> <em>STUDIES</em>
+              </>
+            ) : (
+              breadcrumbTitle
+            )}
+          </h1>
         ) : !hideHeroText && (
           <div className="container">
             <p className="eyebrow light">
