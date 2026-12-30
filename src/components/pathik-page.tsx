@@ -1,4 +1,5 @@
 import {
+  ArrowUp,
   ArrowUpRight,
   BarChart3,
   BriefcaseBusiness,
@@ -160,7 +161,7 @@ export function PathikFooter() {
       <div className="container footer-bottom">
         <span>© 2026 PATHIK. All rights reserved.</span>
         <span>Political consulting & strategic communication</span>
-        <a href="#top">Back to top â†‘</a>
+        <a href="#top">Back to top <ArrowUp size={13} /></a>
       </div>
     </footer>
   );
