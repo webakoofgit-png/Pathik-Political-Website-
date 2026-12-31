@@ -314,15 +314,15 @@ export function AboutPage() {
     <main className="site-shell">
       <PathikHeader />
       <section
-        className="about-breadcrumb"
+        className="inner-hero about-breadcrumb"
         style={{
           backgroundImage: `url(${breadcrumbImage})`,
           ["--mobile-breadcrumb-image" as string]: `url(${mobileBreadcrumbImage})`,
         }}
       >
         <div className="container">
-          <h1 className="about-breadcrumb-title">
-            ABOUT <em>PATHIK</em>
+          <h1 className="inner-breadcrumb-title">
+            <span>ABOUT</span> <em>PATHIK</em>
           </h1>
         </div>
       </section>
