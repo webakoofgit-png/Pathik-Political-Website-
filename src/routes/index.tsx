@@ -19,6 +19,7 @@ import ctaImage from "../assets/cta.jpg";
 import mobileBannerImage from "../assets/mobile banner 1.webp";
 import pathikLogo from "../assets/pathik.png";
 import whyPathikImage from "../assets/why pathik.png";
+import whyPathikStrategyImage from "../assets/why-pathik-strategy-meeting.png";
 import bjpLogo from "../assets/political party logo/BJP.png";
 import congressLogo from "../assets/political party logo/congress.png";
 import ncpLogo from "../assets/political party logo/Ncp.png";
@@ -251,8 +252,8 @@ function Index() {
         <div className="container strategy-grid">
           <div className="strategy-image">
             <img
-              src="https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?auto=format&fit=crop&w=1100&q=85"
-              alt="People gathered in a civic discussion"
+              src={whyPathikStrategyImage}
+              alt="Political strategy team discussing a constituency map"
             />
             <span className="image-caption">Insight begins with listening.</span>
           </div>
@@ -345,8 +346,8 @@ function Index() {
         <div className="container strategy-grid">
           <div className="strategy-image">
             <img
-              src="https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?auto=format&fit=crop&w=1100&q=85"
-              alt="People gathered in a civic discussion"
+              src={whyPathikStrategyImage}
+              alt="Political strategy team discussing a constituency map"
             />
             <span className="image-caption">Insight begins with listening.</span>
           </div>
